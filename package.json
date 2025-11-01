@@ -1,0 +1,17 @@
+{
+  "name": "time-range-merger",
+  "version": "1.0.0",
+  "description": "Merges discontinuous time ranges within a given threshold",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "time",
+    "range",
+    "merge",
+    "intervals"
+  ],
+  "author": "Anmol Sharma",
+  "license": "MIT"
+}
